@@ -1,0 +1,192 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add rooted Toon",
+        "description": "Enter the IP address of your Toon (Settings → Internet on the Toon).",
+        "data": {
+          "host": "IP address",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No rooted Toon found at this address."
+    },
+    "abort": {
+      "already_configured": "This Toon is already configured."
+    }
+  },
+  "entity": {
+    "climate": {
+      "thermostat": {
+        "name": "Thermostat"
+      }
+    },
+    "sensor": {
+      "temperature": {
+        "name": "Room temperature"
+      },
+      "setpoint": {
+        "name": "Setpoint"
+      },
+      "preset": {
+        "name": "Preset",
+        "state": {
+          "comfort": "Comfort",
+          "home": "Home",
+          "sleep": "Sleep",
+          "away": "Away",
+          "holiday": "Holiday"
+        }
+      },
+      "next_change": {
+        "name": "Next program change"
+      },
+      "next_setpoint": {
+        "name": "Next setpoint"
+      },
+      "boiler": {
+        "name": "Boiler",
+        "state": {
+          "off": "Off",
+          "heating": "Heating",
+          "hot_water": "Hot water",
+          "preheating": "Preheating"
+        }
+      },
+      "modulation": {
+        "name": "Boiler modulation"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "eco2": {
+        "name": "eCO2"
+      },
+      "tvoc": {
+        "name": "TVOC"
+      },
+      "power": {
+        "name": "Power usage"
+      },
+      "power_avg": {
+        "name": "Average power usage"
+      },
+      "power_production": {
+        "name": "Power return"
+      },
+      "power_solar": {
+        "name": "Solar power"
+      },
+      "energy_today": {
+        "name": "Electricity today"
+      },
+      "solar_today": {
+        "name": "Solar today"
+      },
+      "gas_today": {
+        "name": "Gas today"
+      },
+      "meter_import_low": {
+        "name": "Meter import low tariff"
+      },
+      "meter_import_normal": {
+        "name": "Meter import normal tariff"
+      },
+      "meter_export_low": {
+        "name": "Meter export low tariff"
+      },
+      "meter_export_normal": {
+        "name": "Meter export normal tariff"
+      },
+      "meter_solar": {
+        "name": "Meter solar"
+      },
+      "meter_gas": {
+        "name": "Meter gas"
+      },
+      "water_flow": {
+        "name": "Water flow"
+      },
+      "water_today": {
+        "name": "Water today"
+      },
+      "water_total": {
+        "name": "Meter water"
+      },
+      "plug_power": {
+        "name": "{name} power"
+      },
+      "smoke_battery": {
+        "name": "{name} battery"
+      }
+    },
+    "binary_sensor": {
+      "heating": {
+        "name": "Heating"
+      },
+      "hot_water": {
+        "name": "Hot water"
+      },
+      "boiler_fault": {
+        "name": "Boiler fault"
+      },
+      "holiday": {
+        "name": "Holiday"
+      },
+      "smoke_connected": {
+        "name": "{name} connection"
+      },
+      "smoke_battery_low": {
+        "name": "{name} battery low"
+      }
+    },
+    "switch": {
+      "program": {
+        "name": "Program"
+      },
+      "plug": {
+        "name": "{name}"
+      }
+    },
+    "number": {
+      "state_temp_comfort": {
+        "name": "Comfort temperature"
+      },
+      "state_temp_home": {
+        "name": "Home temperature"
+      },
+      "state_temp_sleep": {
+        "name": "Sleep temperature"
+      },
+      "state_temp_away": {
+        "name": "Away temperature"
+      }
+    }
+  },
+  "services": {
+    "set_holiday": {
+      "name": "Set holiday",
+      "description": "Put the Toon in holiday mode until a given time.",
+      "fields": {
+        "end": {
+          "name": "End",
+          "description": "When the holiday ends."
+        },
+        "temperature": {
+          "name": "Temperature",
+          "description": "Temperature during the holiday."
+        },
+        "start": {
+          "name": "Start",
+          "description": "Empty = now."
+        }
+      }
+    },
+    "stop_holiday": {
+      "name": "Stop holiday",
+      "description": "Ends the holiday and returns to the normal program."
+    }
+  }
+}

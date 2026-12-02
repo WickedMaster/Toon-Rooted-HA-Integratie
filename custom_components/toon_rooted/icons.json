@@ -1,0 +1,30 @@
+{
+  "entity": {
+    "sensor": {
+      "preset": {"default": "mdi:home-thermometer"},
+      "next_change": {"default": "mdi:clock-outline"},
+      "boiler": {"default": "mdi:water-boiler", "state": {"off": "mdi:water-boiler-off", "heating": "mdi:fire", "hot_water": "mdi:water-thermometer"}},
+      "modulation": {"default": "mdi:fire"},
+      "power_solar": {"default": "mdi:solar-power"},
+      "solar_today": {"default": "mdi:solar-power"},
+      "meter_solar": {"default": "mdi:solar-power"},
+      "power_production": {"default": "mdi:transmission-tower-export"},
+      "water_flow": {"default": "mdi:water"},
+      "water_today": {"default": "mdi:water"},
+      "water_total": {"default": "mdi:water"}
+    },
+    "binary_sensor": {
+      "heating": {"default": "mdi:fire-off", "state": {"on": "mdi:fire"}},
+      "hot_water": {"default": "mdi:water-off", "state": {"on": "mdi:water-thermometer"}},
+      "holiday": {"default": "mdi:bag-suitcase-off", "state": {"on": "mdi:bag-suitcase"}}
+    },
+    "switch": {"program": {"default": "mdi:calendar-clock"}},
+    "number": {
+      "state_temp_comfort": {"default": "mdi:sofa"},
+      "state_temp_home": {"default": "mdi:home"},
+      "state_temp_sleep": {"default": "mdi:bed"},
+      "state_temp_away": {"default": "mdi:walk"}
+    }
+  },
+  "services": {"set_holiday": {"service": "mdi:bag-suitcase"}, "stop_holiday": {"service": "mdi:bag-suitcase-off"}}
+}

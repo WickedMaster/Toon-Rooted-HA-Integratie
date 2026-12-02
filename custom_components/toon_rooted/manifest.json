@@ -1,0 +1,11 @@
+{
+  "domain": "toon_rooted",
+  "name": "Toon (geroot)",
+  "codeowners": ["@WickedMaster"],
+  "config_flow": true,
+  "documentation": "https://toonrooten.nl",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}

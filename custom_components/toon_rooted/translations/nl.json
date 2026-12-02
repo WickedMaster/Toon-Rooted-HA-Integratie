@@ -1,0 +1,192 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Geroote Toon toevoegen",
+        "description": "Vul het IP-adres van je Toon in (staat op de Toon onder Instellingen → Internet).",
+        "data": {
+          "host": "IP-adres",
+          "port": "Poort"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Geen geroote Toon gevonden op dit adres. Klopt het IP-adres en staat de Toon aan?"
+    },
+    "abort": {
+      "already_configured": "Deze Toon is al toegevoegd."
+    }
+  },
+  "entity": {
+    "climate": {
+      "thermostat": {
+        "name": "Thermostaat"
+      }
+    },
+    "sensor": {
+      "temperature": {
+        "name": "Kamertemperatuur"
+      },
+      "setpoint": {
+        "name": "Ingestelde temperatuur"
+      },
+      "preset": {
+        "name": "Stand",
+        "state": {
+          "comfort": "Comfort",
+          "home": "Thuis",
+          "sleep": "Slapen",
+          "away": "Weg",
+          "holiday": "Vakantie"
+        }
+      },
+      "next_change": {
+        "name": "Volgende programmawissel"
+      },
+      "next_setpoint": {
+        "name": "Volgende temperatuur"
+      },
+      "boiler": {
+        "name": "Ketel",
+        "state": {
+          "off": "Uit",
+          "heating": "Verwarmen",
+          "hot_water": "Warm water",
+          "preheating": "Voorverwarmen"
+        }
+      },
+      "modulation": {
+        "name": "Modulatie ketel"
+      },
+      "humidity": {
+        "name": "Luchtvochtigheid"
+      },
+      "eco2": {
+        "name": "eCO2"
+      },
+      "tvoc": {
+        "name": "TVOC"
+      },
+      "power": {
+        "name": "Stroomverbruik"
+      },
+      "power_avg": {
+        "name": "Gemiddeld stroomverbruik"
+      },
+      "power_production": {
+        "name": "Teruglevering"
+      },
+      "power_solar": {
+        "name": "Zonnepanelen vermogen"
+      },
+      "energy_today": {
+        "name": "Stroom vandaag"
+      },
+      "solar_today": {
+        "name": "Zon vandaag"
+      },
+      "gas_today": {
+        "name": "Gas vandaag"
+      },
+      "meter_import_low": {
+        "name": "Meterstand verbruik dal"
+      },
+      "meter_import_normal": {
+        "name": "Meterstand verbruik normaal"
+      },
+      "meter_export_low": {
+        "name": "Meterstand teruglevering dal"
+      },
+      "meter_export_normal": {
+        "name": "Meterstand teruglevering normaal"
+      },
+      "meter_solar": {
+        "name": "Meterstand zonnepanelen"
+      },
+      "meter_gas": {
+        "name": "Meterstand gas"
+      },
+      "water_flow": {
+        "name": "Waterverbruik nu"
+      },
+      "water_today": {
+        "name": "Water vandaag"
+      },
+      "water_total": {
+        "name": "Meterstand water"
+      },
+      "plug_power": {
+        "name": "{name} vermogen"
+      },
+      "smoke_battery": {
+        "name": "{name} batterij"
+      }
+    },
+    "binary_sensor": {
+      "heating": {
+        "name": "Verwarmen"
+      },
+      "hot_water": {
+        "name": "Warm water"
+      },
+      "boiler_fault": {
+        "name": "Ketelstoring"
+      },
+      "holiday": {
+        "name": "Vakantie"
+      },
+      "smoke_connected": {
+        "name": "{name} verbinding"
+      },
+      "smoke_battery_low": {
+        "name": "{name} batterij bijna leeg"
+      }
+    },
+    "switch": {
+      "program": {
+        "name": "Programma"
+      },
+      "plug": {
+        "name": "{name}"
+      }
+    },
+    "number": {
+      "state_temp_comfort": {
+        "name": "Temperatuur Comfort"
+      },
+      "state_temp_home": {
+        "name": "Temperatuur Thuis"
+      },
+      "state_temp_sleep": {
+        "name": "Temperatuur Slapen"
+      },
+      "state_temp_away": {
+        "name": "Temperatuur Weg"
+      }
+    }
+  },
+  "services": {
+    "set_holiday": {
+      "name": "Vakantie instellen",
+      "description": "Zet de Toon op vakantie tot een bepaald moment, met een vaste temperatuur.",
+      "fields": {
+        "end": {
+          "name": "Einde",
+          "description": "Tot wanneer de vakantie duurt."
+        },
+        "temperature": {
+          "name": "Temperatuur",
+          "description": "Temperatuur tijdens de vakantie."
+        },
+        "start": {
+          "name": "Begin",
+          "description": "Leeg = nu."
+        }
+      }
+    },
+    "stop_holiday": {
+      "name": "Vakantie stoppen",
+      "description": "Stopt de vakantie en zet het gewone programma terug."
+    }
+  }
+}
